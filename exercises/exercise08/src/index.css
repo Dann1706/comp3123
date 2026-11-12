@@ -1,0 +1,110 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 30px;
+}
+
+.form-container{
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 15px;
+  border: 2px solid rgb(48, 173, 214);
+}
+
+h1{
+  text-align: center;
+  margin-top: 0;
+}
+
+.data-form{
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px 10px;
+}
+
+.half-width{
+  grid-column: span 3;
+}
+
+.full-width{
+  grid-column: span 6;
+}
+
+.third-column{
+  grid-column: span 2;
+}
+
+.data-form div{
+  text-align: center;
+}
+.data-form label {
+  display: block;
+  margin-bottom: 6px;
+}
+.data-form input:not([type="checkbox"]),
+.data-form select{
+  width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.checkbox-group{
+  grid-column: span 6;
+}
+
+.checkbox-group label {
+  display: inline;
+}
+
+.data-form button {
+  grid-column: span 6;
+  justify-self: center;
+  background-color: rgb(48, 173, 214);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.third-width {
+    grid-column: span 2;
+    min-width: 0;
+}
+
+.third-width input,
+.third-width select {
+    width: 100%;
+}
+
+
+/* Submitted information display */
+
+.submitted-info {
+    display: grid;
+    grid-template-columns: max-content;
+    justify-content: center;
+    margin-top: 25px;
+    padding: 15px;
+    border: 1px solid rgb(48, 173, 214);
+    border-radius: 0;
+}
+
+.submitted-info p {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    column-gap: 12px;
+    align-items: center;
+    margin: 8px 0;
+    font-size: 18px;
+    text-align: left;
+}
+
+.submitted-info strong {
+    color:rgb(48, 173, 214);
+    font-weight: bold;
+    text-align: right;
+}
+
